@@ -1,0 +1,135 @@
+body{
+    background-color: rgb(11, 11, 11);
+    margin: 0;
+  background-color: #1a1a1a;
+  scroll-behavior: smooth;
+overflow-x: hidden;
+    
+}
+
+h1{
+    font-size: 30px; 
+  font-weight: bold;
+  background: linear-gradient(to right, #a64bf4, #ff4fd8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+header{
+    display: flex;
+    justify-content: center;
+}
+.nav-position{
+    position: fixed;
+    margin-top: 0;
+    z-index: 1;
+}
+.nav-hover:hover{
+  border-radius: 70px; 
+  padding: 5px 20px;     
+ background-color: rgba(255, 255, 255, 0.2); /* Slightly darker on hover */
+
+  font-weight: 600;
+  transition: all 0.3s ease; 
+}
+
+.hero,.about ,.skills ,.project,.contact {
+    height: 100vh;
+}
+.section-dark {
+  background-color: #1a1a1a;
+  color: white;
+}
+
+.section-gradient {
+  background: #1f2a36;
+  color: white;
+}
+
+.left{
+    height: 300px ;
+}
+.left a:hover{
+    opacity: 0.7;
+    transition: 0.3s;
+  }
+
+.about-image-container{
+    height:200px;
+}
+
+
+
+.about-paragraph{
+  font-size: 16px;
+}
+
+
+.skills-img img{
+    height: 60px;
+}
+
+
+.project-row{
+  width: 90%;
+  padding-bottom: 20px;
+}
+.card-image{
+height: 200px;
+}
+.contact-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.contact-box{
+  height: 600px;
+  width: 500px;
+  background-color: white;
+  
+}
+.contact-box input{
+  height: 70px;
+  width: 350px;
+}
+.contact-box textarea{
+  height: 100px;
+  width: 350px;
+}
+.form{
+  display: flex;
+  justify-content: center;
+}
+
+
+
+@media (min-width: 576px) {  /* sm */
+  .about-paragraph{
+  font-size: 18px;
+}
+.skills-img{
+  display: none;
+}
+.about-image-container img{
+  height: 100px;
+  width: 100px;
+}
+}
+
+@media (min-width: 768px) {  /* md */
+  .about-paragraph {
+    font-size: 24px;
+  }
+  .about-image-container img{
+  height: 200px;
+  width: 200px;
+}
+h1{
+    font-size: 50px; 
+  font-weight: medium;
+  background: linear-gradient(to right, #a64bf4, #ff4fd8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+}
+
